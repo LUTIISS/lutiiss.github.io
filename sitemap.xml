@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://ssadovskiy.com/ru/</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://ssadovskiy.com/ru/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://ssadovskiy.com/en/" />
+</url>
+<url>
+<loc>https://ssadovskiy.com/en/</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://ssadovskiy.com/ru/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://ssadovskiy.com/en/" />
+</url>
+<url>
+<loc>https://ssadovskiy.com/ru/pass/</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://ssadovskiy.com/ru/pass/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://ssadovskiy.com/en/pass/" />
+</url>
+<url>
+<loc>https://ssadovskiy.com/en/pass/</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://ssadovskiy.com/ru/pass/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://ssadovskiy.com/en/pass/" />
+</url>
+<url>
+<loc>https://ssadovskiy.com/ru/work/gorynych/</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://ssadovskiy.com/ru/work/gorynych/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://ssadovskiy.com/en/work/gorynych/" />
+</url>
+<url>
+<loc>https://ssadovskiy.com/en/work/gorynych/</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://ssadovskiy.com/ru/work/gorynych/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://ssadovskiy.com/en/work/gorynych/" />
+</url>
+</urlset>

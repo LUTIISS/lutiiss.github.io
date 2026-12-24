@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,40125,a=>{"use strict";var b=a.i(80845);a.s(["LocaleSync",0,function({locale:a}){return(0,b.useEffect)(()=>{document.documentElement.lang=a},[a]),null}])}]);

@@ -1,0 +1,46 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/430ex93eyfp96.js"
+3:I[52504,["$2"],"SmoothScroll"]
+4:I[80827,["$2"],"default"]
+5:I[27153,["$2"],"default"]
+6:"/_next/static/chunks/1e-vjxruz6edf.js"
+7:I[15400,["$2","$6"],"LostSky"]
+8:I[4277,["$2"],"PageTransition"]
+14:"ViewportBoundary"
+15:I[31054,["$2"],"$14"]
+16:"MetadataBoundary"
+17:I[31054,["$2"],"$16"]
+18:"$Sreact.suspense"
+:HL["/_next/static/chunks/44zt46-rrc6d1.css","style"]
+a:X
+d:X
+d:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function () {\n  var language = (navigator.languages && navigator.languages[0]) || navigator.language || \"\";\n  location.replace(/^ru\\b/i.test(language) ? \"/ru/\" : \"/en/\");\n})();"}}],"$Lf","$L10"],["$L11"],"$L12"]}],"p":"$@13","v":null,"s":"$a"}}]]
+b:[["children",{"s":"(root)","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","main",null,{"id":"content","className":"relative flex min-h-svh","children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"if(!/^\\/(ru|en)(\\/|$)/.test(location.pathname))document.documentElement.lang=/^ru\\b/i.test(navigator.language||\"\")?\"ru\":\"en\";"}}],["$","$L7",null,{"className":"absolute inset-0"}],[["$","div","ru",{"data-only":"ru","lang":"ru","className":"frame relative z-10 flex flex-col items-start justify-end pb-10 md:pb-14","children":[["$","h1",null,{"className":"font-display text-headline font-semibold text-balance","children":[["$","span",null,{"className":"sr-only","children":"404. "}],"Здесь только облака"]}],["$","a",null,{"href":"/ru/","className":"mt-8 inline-flex min-h-12 items-center rounded-full bg-ink px-7 font-medium text-paper transition-opacity duration-300 hover:opacity-80","children":"На главную"}]]}],["$","div","en",{"data-only":"en","lang":"en","className":"frame relative z-10 flex flex-col items-start justify-end pb-10 md:pb-14","children":[["$","h1",null,{"className":"font-display text-headline font-semibold text-balance","children":[["$","span",null,{"className":"sr-only","children":"404. "}],"Nothing here but clouds"]}],["$","a",null,{"href":"/en/","className":"mt-8 inline-flex min-h-12 items-center rounded-full bg-ink px-7 font-medium text-paper transition-opacity duration-300 hover:opacity-80","children":"Home page"}]]}]]]}],[]]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/44zt46-rrc6d1.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/430ex93eyfp96.js","async":true}]],["$","html",null,{"lang":"ru","data-intro":"pending","className":"yhvqTa_variable sLJoNW_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"document.documentElement.lang=location.pathname.indexOf(\"/en/\")===0?\"en\":\"ru\";if([\"/ru/\",\"/en/\",\"/ru\",\"/en\"].indexOf(location.pathname)>-1){history.scrollRestoration=\"manual\"}(function(){try{var t=new URLSearchParams(location.search).get(\"theme\");if(t===\"light\"||t===\"dark\"||t===\"khaki\"){document.documentElement.setAttribute(\"data-theme\",t)}}catch(e){}})();"}}]}],["$","body",null,{"children":[["$","$L3",null,{}],["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","main",null,{"id":"content","className":"relative flex min-h-svh","children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"if(!/^\\/(ru|en)(\\/|$)/.test(location.pathname))document.documentElement.lang=/^ru\\b/i.test(navigator.language||\"\")?\"ru\":\"en\";"}}],["$","$L7",null,{"className":"absolute inset-0"}],[["$","div","ru",{"data-only":"ru","lang":"ru","className":"frame relative z-10 flex flex-col items-start justify-end pb-10 md:pb-14","children":[["$","h1",null,{"className":"font-display text-headline font-semibold text-balance","children":[["$","span",null,{"className":"sr-only","children":"404. "}],"Здесь только облака"]}],["$","a",null,{"href":"/ru/","className":"mt-8 inline-flex min-h-12 items-center rounded-full bg-ink px-7 font-medium text-paper transition-opacity duration-300 hover:opacity-80","children":"На главную"}]]}],["$","div","en",{"data-only":"en","lang":"en","className":"frame relative z-10 flex flex-col items-start justify-end pb-10 md:pb-14","children":[["$","h1",null,{"className":"font-display text-headline font-semibold text-balance","children":[["$","span",null,{"className":"sr-only","children":"404. "}],"Nothing here but clouds"]}],["$","a",null,{"href":"/en/","className":"mt-8 inline-flex min-h-12 items-center rounded-full bg-ink px-7 font-medium text-paper transition-opacity duration-300 hover:opacity-80","children":"Home page"}]]}]]]}],[]]}],["$","$L8",null,{}]]}]]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#efefec","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#111110","media":"(prefers-color-scheme: dark)"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Сергей Садовский · Sergey Sadovskiy"}],["$","meta","1",{"name":"description","content":"Product designer. I design data platforms, internal tools and corporate portals, and AI helps me launch them faster."}],["$","meta","2",{"name":"robots","content":"noindex"}],["$","meta","3",{"property":"og:title","content":"Sergey Sadovskiy — AI-native Product Designer"}],["$","meta","4",{"property":"og:description","content":"Product designer. I design data platforms, internal tools and corporate portals, and AI helps me launch them faster."}],["$","meta","5",{"property":"og:site_name","content":"ssadovskiy.com"}],["$","meta","6",{"property":"og:locale","content":"en_US"}],["$","meta","7",{"property":"og:image","content":"https://ssadovskiy.com/og/en.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Sergey Sadovskiy — AI-native Product Designer"}],["$","meta","11",{"property":"og:locale:alternate","content":"ru_RU"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Sergey Sadovskiy — AI-native Product Designer"}],"$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20"]}]}],null]}],"$L21"]}],"p":"$@22","v":null,"s":"$a"}},"u":"$@23","b":"u4YzJkhI0_KSuTUGsxAeV"}
+25:"/_next/static/chunks/3p0lj99fnxory.js"
+26:I[15697,["$2","$25"],""]
+27:I[31054,["$2"],"OutletBoundary"]
+29:I[39032,["$2"],"IconMark"]
+24:["$","meta",null,{"httpEquiv":"refresh","content":"0; url=/ru/"}]
+f:["$","noscript",null,{"children":"$24"}]
+10:["$","p",null,{"style":{"padding":"24px"},"children":[["$","$L26",null,{"href":"/ru/","children":"Русская версия"}]," · ",["$","$L26",null,{"href":"/en/","children":"English"}]]}]
+11:["$","script","script-0",{"src":"/_next/static/chunks/3p0lj99fnxory.js","async":true}]
+12:["$","$L27",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]
+19:["$","meta","15",{"name":"twitter:description","content":"Product designer. I design data platforms, internal tools and corporate portals, and AI helps me launch them faster."}]
+1a:["$","meta","16",{"name":"twitter:image","content":"https://ssadovskiy.com/og/en.png"}]
+1b:["$","meta","17",{"name":"twitter:image:alt","content":"Sergey Sadovskiy — AI-native Product Designer"}]
+1c:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+1d:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+1e:["$","link","20",{"rel":"icon","href":"/favicon.ico?favicon.2cjivnq0yxb5c.ico","sizes":"48x48","type":"image/x-icon"}]
+1f:["$","link","21",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.048_cenmfy659.png","sizes":"180x180","type":"image/png"}]
+20:["$","$L29","22",{}]
+21:["$","meta",null,{"name":"next-size-adjust","content":""}]
+a:300
+28:null
+23:true
+a:C
+c:"$undefined"
+9:"$undefined"
+22:"$undefined"
+13:"$undefined"

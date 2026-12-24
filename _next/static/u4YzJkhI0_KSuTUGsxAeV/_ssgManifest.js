@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002F[locale]","\u002F[locale]\u002Fmanifest.webmanifest","\u002F[locale]\u002Fpass","\u002F[locale]\u002Fsergey-sadovskiy.docx","\u002F[locale]\u002Fsergey-sadovskiy.pdf","\u002F[locale]\u002Fsergey-sadovskiy.vcf","\u002F[locale]\u002Fwork\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

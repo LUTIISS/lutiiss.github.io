@@ -1,0 +1,6 @@
+This site includes third-party software.
+
+Paper Shaders (@paper-design/shaders, @paper-design/shaders-react)
+Copyright 2026 Paper
+Powered by Paper Shaders: https://shaders.paper.design
+Licensed under the Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0
